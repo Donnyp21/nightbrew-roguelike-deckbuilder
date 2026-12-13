@@ -1,6 +1,8 @@
 # NIGHTBREW: every card is an ingredient — brew 3 of a flavour and the pot boils over - 36 cards, 12 spirits, 3 flooded floors, 12 charms
 
-![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg) ![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Donnyp21/nightbrew-roguelike-deckbuilder/reward.svg) ![deadline](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Donnyp21/nightbrew-roguelike-deckbuilder/deadline.svg) ![entries](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Donnyp21/nightbrew-roguelike-deckbuilder/entries.svg)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Donnyp21/nightbrew-roguelike-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/Donnyp21/nightbrew-roguelike-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 A roguelike deckbuilder in a flooded kopitiam. You are the night barista;
 the spirits of stale buns, sour cups and steam wraiths woke thirsty at
